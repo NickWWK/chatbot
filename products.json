@@ -1,0 +1,122 @@
+[
+    {
+        "productid": "1001",
+        "category": "Snack & Dessert",
+        "productname": "LOTTE ALMOND PEPERO 32g",
+        "price": 11.9,
+        "description": "Wheat Flour, Almond(Nuts Products), Sugar, Vegetable Fat(Palm Oil, Sunflower Oil, Emulsifier(Lecithin, Antioxidant (Tocopherol), Acidity Regulator(Citric Acid), Shortening( Palm Oil, Antioxidant(Tocopherol)), Lactose(Milk Products), Cocoa Mass, Cocoa Butter, Condensed Milk, Soft Wheat( Wheat, Glutinous Rice), Milk Fat Preparation, Whey Permeate Powder (Milk Products), Egg, Whole Milk Powder, Malt Extract(Cereals Containing Gluten), Humectant(Sodium Phosphate Tribasic), Raising Agent(Ammonium Bicarbonate, Sodium Bicarbonate), Salt, Fructose, Emulsifier (Lecithin, E476), Artificial Flavors( Vanilla), Flavor Enhancer( Papain), Yeast, Peanut Powder.",
+        "barcode": "8801062267712"
+    },
+    {
+        "productid": "1002",
+        "category": "Snack & Dessert",
+        "productname": "FERRERO ROCHER T30 375g",
+        "price": 128.9,
+        "description": "MILK CHOCOLATE 30%(SUGAR, COCOA BUTTER, COCOA MASS, SKIMMED MILK POWDER, ANHYDROUS MILKFAT, EMULSIFIER: LECITHIN (SOY), FLAVOURING: VANILLIN), HAZELNUTS 28.5%, SUGAR, VEGETABLE FAT, WHEAT FLOUR, WHEY POWDER, FAT-REDUCED COCOA POWDER, EMULSIFIER: LECITHIN (SOY), RAISING AGENT: SODIUM BICARBONATE, SALT, FLAVOURING: VANILLIN.",
+        "barcode": "8000500032237"
+    },
+    {
+        "productid": "1003",
+        "category": "Snack & Dessert",
+        "productname": "LADYBIRD ROASTED & SALTED PEANUT 320g",
+        "price": 38.9,
+        "description": "Delicious, tasty and natural snack for everyone",
+        "barcode": "4891021010118"
+    },
+    {
+        "productid": "1004",
+        "category": "Snack & Dessert",
+        "productname": "CHIPS AHOY ORIGINAL CHOCOLATE FLV CHIP COOKIES 340g",
+        "price": 39.9,
+        "description": "Introduced in 1963, Chips Ahoy! is one of the world's favorite cookies baked with chocolate chips into every bite. The combination of tasty chocolate beans in crisp buttery cookies is consumers’ favorite.",
+        "barcode": "6901668930460"
+    },
+    {
+        "productid": "1005",
+        "category": "Snack & Dessert",
+        "productname": "CALBEE CALBEE HOT & SPICY FLAVOURED POTATO CHIPS 55G",
+        "price": 13.4,
+        "description": "This product contains gluten and soyabean products. Produced in a factory where crustacean, egg, fish, peanut, milk and nut products are also handled.",
+        "barcode": "4901330300111"
+    },
+    {
+        "productid": "1006",
+        "category": "Body Wash",
+        "productname": "DOVE BEAUTY NOURISHING BODY WASH 750g",
+        "price": 38.9,
+        "description": "Only Dove has NutriumMoisture ® , similar to your skin’s natural moisturization that can be more easily and deeply absorbed. It nourishes every inch of the skin , leaving skin plump to touch and beautiful to see. Deeply nourishing, superior absorption, beauty that you can see and touch.",
+        "barcode": "6902088309478"
+    },
+    {
+        "productid": "1007",
+        "category": "Body Wash",
+        "productname": "BIORE MEN'S BODY FOAM 750ML",
+        "price": 30.9,
+        "description": "Formulated for men's skin, effectively wash away sweat and dirt- No sticky feeling, keep you clean and refresh after bath- Easy to wash away, let you enjoy a relaxing bath-Refreshing fragrance to wash away body odor",
+        "barcode": "4898888810080"
+    },
+    {
+        "productid": "1008",
+        "category": "Body Wash",
+        "productname": "Dettol Proskin Honey Glow Shower Cream 950g",
+        "price": 67.9,
+        "description": "With a scent of honey and added moisturizers, it gently cleanses and nourishes your skin while protecting it from germs, for a soft and supple feeling. Dermatologically tested. If skin has allergic reactions, please stop to use. Avoid contact with eyes.",
+        "barcode": "4895173255953"
+    },
+    {
+        "productid": "1009",
+        "category": "Body Wash",
+        "productname": "LUX BOTANICALS FOAM SAKURA 400ML",
+        "price": 28,
+        "description": "Infused with Japan Sakura Fragrance, luxurious Foam Texture, niacinamide (Vitamin B3) Infused Shower foam, with Aminoacid Moisturing Essences, easy to rinse off, 100% Natural Extracts of Botanical Beauty Oils, paraben & Colorant Free, recommended for daily use.",
+        "barcode": "6902088935561"
+    },
+    {
+        "productid": "1010",
+        "category": "Body Wash",
+        "productname": "ENCHANTEUR Shower Gel (Romantic) 650ml",
+        "price": 39.9,
+        "description": "Enriched with Rose Essence & Natural Olive Oil to moisturize your skin, enhance your skin's softness and smoothness. The jelly-form shower gel with exclusive luxury Romantic fragrance lingers with a touch of freshness, giving you a whole new shower experience. - Enriched with Natural Olive Oil to moisturize your skin - Refreshing Jelly-form shower gel",
+        "barcode": "8888202033437"
+    },
+    {
+        "productid": "1011",
+        "category": "Breakfast & Jam",
+        "productname": "SELECT CRUNCHY PEANUT BUTTER 340g",
+        "price": 19.9,
+        "description": "Select Crunchy Peanut Butter have a mellow and rich peanut aroma in the mouth. It is full of peanuts, chewy texture, fragrant and rich in layers.capture the taste buds of the whole family.",
+        "barcode": "4898118964415"
+    },
+    {
+        "productid": "1012",
+        "category": "Breakfast & Jam",
+        "productname": "CARNATION REDUCED FAT EVAPORATED MILK 410g",
+        "price": 16.5,
+        "description": "Nestle® Carnation® Reduced Fat Evaporated Milk contains 50% less fat but with the same great taste and richness, and is a good choice for those who pursue healthiness.",
+        "barcode": "6917878005737"
+    },
+    {
+        "productid": "1013",
+        "category": "Breakfast & Jam",
+        "productname": "GARDEN CHIFFON CAKE - LEMON FLV",
+        "price": 10,
+        "description": "CHIFFON CAKE - LEMON FLV",
+        "barcode": "89782040985"
+    },
+    {
+        "productid": "1014",
+        "category": "Breakfast & Jam",
+        "productname": "GARDEN SUPER SOFT CAKE-VANILLA FLAVOR 8 Slices",
+        "price": 25.5,
+        "description": "SUPER SOFT CAKE-VANILLA FLAVOR (8 slices) - Soft cake with Vanilla flavour",
+        "barcode": "89782044723"
+    },
+    {
+        "productid": "1015",
+        "category": "Breakfast & Jam",
+        "productname": "GARDEN CREAM BUN - CHEESE & BACON FLV",
+        "price": 10,
+        "description": "Lacto-ovo Vegetarian ~ High calcium, aids in the development of strong bones and teeth and may help to improve bone density ~ fluffy bun with smooth cream fillings",
+        "barcode": "89782033352"
+    }
+]

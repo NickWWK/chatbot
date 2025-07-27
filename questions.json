@@ -1,0 +1,27 @@
+[
+  {
+    "qid": "1001",
+    "question": "What payment methods can I choose?",
+    "answer": "We support Visa, MasterCard, American Express, WeChat Pay (HK), PayMe, Octopus App and Alipay HK for payment. Orders will be charged in Hong Kong dollars."
+  },
+  {
+    "qid": "1002",
+    "question": "What kind of delivery methods is provided?",
+    "answer": "Home Delivery: We provide door-to-door delivery service for online order and order will be delivered depending on the delivery date and time slot selected at checkout. \n\nSupplier Direct Delivery: For product with \"Supplier Direct Delivery*\" label on name, merchant will contact customer for delivery arrangement and send the order to customer directly."
+  },
+  {
+    "qid": "1003",
+    "question": "How long does it take to receive my order and how to enjoy free delivery?",
+    "answer": "Home Delivery: Spend upon $350 and order before 11am can enjoy free same day delivery. For orders below $350, delivery fee of $50 shall apply.\n\nSupplier Direct Delivery: Our merchant will handle and ship \"Supplier Direct Delivery*\" goods to customer directly. After an order is placed, merchant will contact customer via phone or email for delivery arrangement."
+  },
+  {
+    "qid": "1004",
+    "question": "Can I change the information of my order, or cancel it?",
+    "answer": "For any missing/ wrong/ defective items, please email us at Parknshop.info@asw.com.hk with your order no. and pictures of your item within 7 days upon receipt.\n\nRemarks:\n\n1. Items must be returned in the original box and must include all the original tag, label and packaging.\n\n2. Each order can only be returned once.\n\n3. Please note that only one refund request can be made per each order. Items cannot be returned/refunded for non-quality reasons."
+  },
+  {
+    "qid": "1005",
+    "question": "Can I choose to refund or request change when use eVoucher to check out?",
+    "answer": "Sorry but no change will be given if eVoucher applied for check out."
+  }
+]

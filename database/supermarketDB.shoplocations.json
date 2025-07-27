@@ -1,0 +1,60 @@
+[{
+  "_id": {
+    "$oid": "66ca27e300dee21c5bd3059f"
+  },
+  "shopid": 1001,
+  "storename": "Comet Mansion",
+  "address": "Shop 6-8 & 16-26 on G/F, Comet Mansion, Nos. 45-67 Fung Cheung Road, Yuen Long, N.T.",
+  "latlnt": "22.4425159,114.0324707",
+  "operationtime": "0000-2359",
+  "phone": "24771324",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66ca280400dee21c5bd305a2"
+  },
+  "shopid": 1002,
+  "storename": "Ho Shun Fook",
+  "address": "Shop No. G01, G/F, Ho Shun Fook Building, 60 Sau Fu Street, Yuen Long, N.T.",
+  "latlnt": "22.4454745, 114.02374",
+  "operationtime": "0730 - 2200",
+  "phone": "23704833",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66ca282700dee21c5bd305a4"
+  },
+  "shopid": 1003,
+  "storename": "Yoho Mall II",
+  "address": "Shop No. A233, Level 2, YOHO MALL II, 8 Long Yat Road, Yuen Long, N.T.",
+  "latlnt": "22.4455645,114.0352512",
+  "operationtime": "0830 - 2200",
+  "phone": "27776707",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66ca287e00dee21c5bd305a7"
+  },
+  "shopid": 1004,
+  "storename": "Golden Plaza 1",
+  "address": "Shop Nos. 3, 5, 6-7, 8-9, 10-11, 12-13, 15 & 17-18 and a Corridor, Ground Floor, Golden Plaza, 28 Shui Che Kwun Street, Yuen Long, New Territories.",
+  "latlnt": "22.445158,114.0211745",
+  "operationtime": "0830-2130",
+  "phone": "24696723",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66ca288a00dee21c5bd305a9"
+  },
+  "shopid": 1005,
+  "storename": "Kwong Wah",
+  "address": "1/F Kwong Wah Centre, 38 Fau Tsoi Street, Yuen Long, NT",
+  "latlnt": "22.443977,114.030067",
+  "operationtime": "0800-2230",
+  "phone": "24421297",
+  "__v": 0
+}]
